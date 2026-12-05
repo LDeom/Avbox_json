@@ -1,7 +1,7 @@
 /*"Emby服务器URL (例如 http://localhost:8096): "*/
-let host = 'https://emby.bangumi.ca';
-let Token = "8b0b16aae7e8403cb3d19969b82c3902";
-let Users = "80e861cbff1343bfa0bedcea78895b91";
+let host = 'https://link01.okemby.org:8443/';
+let Token = "305755a70cda4c1abc6b10fae4b0810c";
+let Users = "0cf258acffe14ff69c85a3181ce0dc32";
 let headers = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
     "Referer": host + "/",

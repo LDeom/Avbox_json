@@ -1,5 +1,5 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/jar/asset_c6b30559.bin;md5;c6b30559d6070466f8d4c34ae7ef46f7",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/jar/asset_7fe13e6e.bin;md5;7fe13e6e31e889c885651c7b4327fc89",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/logo.png",
   "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
@@ -158,17 +158,6 @@
       "changeable": 1
     },
     {
-      "key": "快映fox",
-      "name": "疾映 | 免扫2K",
-      "type": 3,
-      "api": "csp_AppFox",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_d5774008.json",
-      "changeable": 1
-    },
-    {
       "key": "一起看影视",
       "name": "共赏 | 免扫2K",
       "type": 3,
@@ -227,7 +216,7 @@
     },
     {
       "key": "韩圈",
-      "name": "韩流 | 免扫4K",
+      "name": "韩流 | 免扫2K",
       "type": 3,
       "api": "csp_Hxq",
       "searchable": 1,
@@ -316,24 +305,10 @@
       "quickSearch": 1
     },
     {
-      "key": "王子",
-      "name": "储君 | 免扫4K",
-      "type": 3,
-      "api": "csp_AppGet",
-      "searchable": 1,
-      "changeable": 1,
-      "ext": {
-        "url": "https://app.95112475.xyz",
-        "dataKey": "5a9w6x58dsq6z3a6",
-        "dataIv": "5a9w6x58dsq6z3a6"
-      },
-      "quickSearch": 1
-    },
-    {
       "key": "Easy-EmbyJS",
       "name": "简易 | Emby免扫4K",
       "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/js/asset_7bdbcde6.js",
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/js/asset_a3ea6bf3.js",
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1,
@@ -344,7 +319,7 @@
       "name": "📺️企鹅 | 官方",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/js/asset_c5d8a33f.js",
-      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_f553caa2.js",
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_4bf1aff9.js",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -354,7 +329,7 @@
       "name": "🥝猕猴桃 | 官方",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/js/asset_c5d8a33f.js",
-      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_92b177c7.js",
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_0db68605.js",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -364,7 +339,7 @@
       "name": "📺️优裤 | 官方",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/js/asset_c5d8a33f.js",
-      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_6886771a.js",
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_1046ba48.js",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -374,7 +349,7 @@
       "name": "🥭芒果 | 官方",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/js/asset_c5d8a33f.js",
-      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_e00fa727.js",
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_98026a1e.js",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -384,7 +359,7 @@
       "name": "📺️B站 | 官方",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/js/asset_c5d8a33f.js",
-      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_780c48fc.js",
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_7c432270.js",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -623,24 +598,19 @@
       "changeable": 1
     },
     {
-      "key": "咕咕动漫",
-      "name": "斑鸠 | 动漫",
-      "type": 3,
-      "searchable": 1,
-      "api": "csp_AppGet",
-      "ext": {
-        "url": "https://www.gugu3.com",
-        "dataKey": "nKfZ8KX6JTNWRzTD",
-        "dataIv": "nKfZ8KX6JTNWRzTD"
-      },
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
       "key": "赏月动漫",
       "name": "望月 | 动漫",
       "type": 3,
       "api": "csp_AnimeTsukimi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "稀饭动漫",
+      "name": "米粥 | 动漫",
+      "type": 3,
+      "api": "csp_AnimeXifan",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -689,7 +659,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_7384431d.bin",
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_222f595f.bin",
       "changeable": 1
     },
     {
@@ -722,27 +692,26 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
-      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_eeeee766.bin"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_81a4b76c.bin"
     },
     {
-      "key": "枫叶",
-      "name": "枫叶 • 秒播",
+      "key": "裤佬枫叶影视",
+      "name": "👖裤佬丨枫叶丨影视",
       "type": 3,
-      "api": "csp_AppFENGYE",
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/js/asset_adeac7be.py",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "changeable": 1
     },
     {
-      "key": "山楂",
-      "name": "山楂 • 秒播",
+      "key": "山楂影视",
+      "name": "💥｜山楂 | 影视",
       "type": 3,
-      "api": "csp_AppSHANZ",
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/js/asset_ce2ca4e4.py",
       "searchable": 1,
+      "changeable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1
+      "filterable": 1
     },
     {
       "key": "八戒",
@@ -763,6 +732,35 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
+    },
+    {
+      "key": "王子",
+      "name": "储君 | 免扫4K",
+      "type": 3,
+      "api": "csp_AppGet",
+      "searchable": 1,
+      "changeable": 1,
+      "ext": {
+        "url": "https://app.95112475.xyz",
+        "dataKey": "5a9w6x58dsq6z3a6",
+        "dataIv": "5a9w6x58dsq6z3a6"
+      },
+      "quickSearch": 1
+    },
+    {
+      "key": "Gugu",
+      "name": "咕咕 • 动漫",
+      "type": 3,
+      "api": "csp_AppGet",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "url": "https://www.gugu3.com",
+        "dataKey": "nKfZ8KX6JTNWRzTD",
+        "dataIv": "nKfZ8KX6JTNWRzTD"
+      }
     },
     {
       "key": "飞娱影视",
@@ -911,14 +909,14 @@
       "changeable": 1
     },
     {
-      "key": "csp_XBPQ_haoxi",
-      "name": "🍎┃好戏┃2K",
+      "key": "好戏影视",
+      "name": "好戏｜影视",
       "type": 3,
       "api": "csp_XBPQ",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_de5bff52.json",
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_3948cab9.json",
       "changeable": 1
     },
     {
@@ -985,14 +983,14 @@
       "changeable": 1
     },
     {
-      "key": "csp_slgq",
-      "name": "👑石榴蓝光👑",
+      "key": "csp_菲克",
+      "name": "👑菲克蓝光👑",
       "type": 3,
       "api": "csp_XBPQ",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_c77f4a1b.json",
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_dc13bdea.json",
       "changeable": 1
     },
     {
@@ -1032,28 +1030,6 @@
       "changeable": 1
     },
     {
-      "key": "🔱｜专线⑭ 🏅",
-      "name": "🔱｜专线⑭ 🏅",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_dba14c68.json",
-      "changeable": 1
-    },
-    {
-      "key": "csp_xBPQ_疯狗",
-      "name": "🐕┃疯狗┃2K",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_1d1c6cc0.json",
-      "changeable": 1
-    },
-    {
       "key": "xbpq_喵次元",
       "name": "喵喵┃动漫",
       "type": 3,
@@ -1081,49 +1057,6 @@
       "changeable": 1
     },
     {
-      "key": "csp_子子",
-      "name": "🗽┃子子┃2K",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_00479982.json",
-      "changeable": 1
-    },
-    {
-      "key": "往往",
-      "name": "🐶┃汪汪┃2K",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_884793ee.json",
-      "changeable": 1
-    },
-    {
-      "key": "XBPQ_一只蜗",
-      "name": "🐂┃一蜗┃2K",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_79fcaa81.json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "csp_101",
-      "name": "🛎┃LOL┃2K",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_9d78b48c.json",
-      "changeable": 1
-    },
-    {
       "key": "csp_圣城",
       "name": "🏰┃圣城┃2K",
       "type": 3,
@@ -1132,17 +1065,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_bc72ee49.json",
-      "changeable": 1
-    },
-    {
-      "key": "csp_兔年",
-      "name": "🐇┃YYD┃2K",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_3106d3a5.json",
       "changeable": 1
     },
     {
@@ -1185,6 +1107,71 @@
       "changeable": 1
     },
     {
+      "key": "csp_盒子",
+      "name": "🍁┃电盒┃2K",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_2a6d1513.json",
+      "changeable": 1
+    },
+    {
+      "key": "csp_日后",
+      "name": "🌜┃348┃2K",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_cd275d24.json",
+      "changeable": 1
+    },
+    {
+      "key": "csp_xBPQ_奇优",
+      "name": "🌝┃奇优┃2K",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_6a1bfa80.json",
+      "changeable": 1
+    },
+    {
+      "key": "素白",
+      "name": "🦢┃小白┃2K",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_c8a36b71.json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "7️⃣csp_七月影视",
+      "name": "7️⃣┃柒月┃2K",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_c4d2c7bc.json",
+      "changeable": 1
+    },
+    {
+      "key": "csp_slgq",
+      "name": "👑石榴蓝光👑",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_c77f4a1b.json",
+      "changeable": 1
+    },
+    {
       "key": "qiyue",
       "name": "👑七月蓝光👑",
       "type": 3,
@@ -1196,14 +1183,47 @@
       "changeable": 1
     },
     {
-      "key": "csp_菲克",
-      "name": "👑菲克蓝光👑",
+      "key": "app影院",
+      "name": "🔥app影院🔥",
       "type": 3,
       "api": "csp_XBPQ",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_dc13bdea.json",
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_d69912db.json",
+      "changeable": 1
+    },
+    {
+      "key": "csp_星辰",
+      "name": "星辰┃影视",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "ext": {
+        "主页url": "http://www.xingchenwu.com/",
+        "简介": "【大千视界】提醒您请勿相信影片中的广告，以免上当受骗！+<span class=\"detail-sketch\">&&</span>",
+        "导演": "导演：&&</p>",
+        "主演": "主演：&&</p>",
+        "影片状态": "状态：&&</p>",
+        "影片类型": "类型：&&</p>",
+        "数组": "stui-vodlist__thumb lazyload\"&&</a>",
+        "标题": "title=\"&&\"",
+        "副标题": "✨大千视界蓝光✨+text-right\">&&</span>",
+        "图片": "data-original=\"&&\"",
+        "链接": "href=\"&&\"",
+        "搜索url": "http://www.xingchenwu.com/search.php;post;searchword={wd}",
+        "搜索数组": "stui-vodlist__thumb lazyload\"&&</a>",
+        "搜索标题": "title=\"&&\"",
+        "搜索副标题": "text-right\">&&</span>",
+        "搜索图片": "data-original=\"&&\"",
+        "搜索链接": "href=\"&&\"",
+        "线路数组": "<h3&&/h3>",
+        "线路标题": "大千视界专享✨+>&&<",
+        "播放链接": "href='&&'",
+        "分类url": "http://www.xingchenwu.com/{cateId}/index{catePg}.html[http://www.xingchenwu.com/{cateId}/index.html];;ak",
+        "分类": "电影$dianying#电视剧$dianshiju#综艺$zongyi#动漫$dongman"
+      },
+      "searchable": 1,
+      "quickSearch": 1,
       "changeable": 1
     },
     {
@@ -1779,6 +1799,19 @@
       }
     },
     {
+      "key": "123云盘",
+      "name": "壹贰叁 | 云盘",
+      "type": 3,
+      "api": "csp_Pan123",
+      "searchable": 0,
+      "filterable": 0,
+      "changeable": 0,
+      "style": {
+        "type": "list",
+        "ratio": 1.433
+      }
+    },
+    {
       "key": "bfzy_暴风",
       "name": "🌪️┃暴风┃采集",
       "type": 1,
@@ -1797,19 +1830,19 @@
       "changeable": 1
     },
     {
-      "key": "lziapi_量子",
-      "name": "🥑┃量子┃采集",
+      "key": "ffzy_非凡",
+      "name": "🥗┃非凡┃采集",
       "type": 1,
-      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "api": "http://cj.ffzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
     },
     {
-      "key": "ffzy_非凡",
-      "name": "🥗┃非凡┃采集",
+      "key": "huya_虎牙采集",
+      "name": "🐯虎牙┃采集",
       "type": 1,
-      "api": "http://cj.ffzyapi.com/api.php/provide/vod/",
+      "api": "https://www.huyaapi.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
@@ -1824,24 +1857,41 @@
       "changeable": 1
     },
     {
-      "key": "ruyi",
-      "name": "如意资源",
+      "key": "csp_xml_光速",
+      "name": "❤光速资源",
       "type": 1,
-      "api": "https://cj.rycjapi.com/api.php/provide/vod/?ac=list",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "categories": [
-        "短剧",
-        "国产剧",
         "动作片",
         "喜剧片",
         "科幻片",
+        "恐怖片",
         "爱情片",
-        "纪录片",
-        "动画片",
+        "剧情片",
+        "战争片",
+        "记录片",
+        "动漫电影",
+        "大陆剧",
         "欧美剧",
-        "香港剧"
+        "港澳剧",
+        "韩剧",
+        "台湾剧",
+        "日剧",
+        "海外剧",
+        "泰剧",
+        "体育赛事",
+        "国产动漫",
+        "日韩动漫",
+        "欧美动漫",
+        "港台动漫",
+        "海外动漫",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺"
       ],
       "changeable": 1
     },
@@ -2382,19 +2432,6 @@
       }
     },
     {
-      "key": "童趣",
-      "name": "童趣 | 知识",
-      "type": 3,
-      "api": "csp_TongQu",
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      }
-    },
-    {
       "key": "兔小贝",
       "name": "兔宝宝 | 知识",
       "type": 3,
@@ -2514,7 +2551,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/json/%E5%B0%91%E5%84%BF%E6%95%99%E8%82%B2.json",
+        "json": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/json/%E5%B0%91%E5%84%BF%E6%95%99%E8%82%B2.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -2531,7 +2568,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/json/%E5%B0%8F%E5%AD%A6%E8%AF%BE%E5%A0%82.json",
+        "json": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/json/%E5%B0%8F%E5%AD%A6%E8%AF%BE%E5%A0%82.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -2548,7 +2585,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/json/%E5%88%9D%E4%B8%AD%E8%AF%BE%E5%A0%82.json",
+        "json": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/json/%E5%88%9D%E4%B8%AD%E8%AF%BE%E5%A0%82.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -2565,7 +2602,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/json/%E9%AB%98%E4%B8%AD%E8%AF%BE%E5%A0%82.json",
+        "json": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/json/%E9%AB%98%E4%B8%AD%E8%AF%BE%E5%A0%82.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -2636,6 +2673,19 @@
       "changeable": 0
     },
     {
+      "key": "童趣",
+      "name": "童趣 | 知识",
+      "type": 3,
+      "api": "csp_TongQu",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.618
+      }
+    },
+    {
       "key": "听书网",
       "name": "听书网",
       "type": 3,
@@ -2655,10 +2705,24 @@
       "changeable": 0
     },
     {
+      "key": "裤佬博看听书",
+      "name": "博看丨听书",
+      "type": 3,
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/js/asset_86074e0b.js",
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1
+      },
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_c7d6eed6.js",
+      "searchable": 1,
+      "quickSearch": 0
+    },
+    {
       "key": "275听书",
       "name": "275听书",
       "type": 3,
-      "api": "https://gitee.com/kevin0973/lc/raw/master/lib/275%E5%90%AC%E4%B9%A6.py",
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/js/asset_6a30ae91.py",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
@@ -2673,20 +2737,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_cda0e7f7.json"
-    },
-    {
-      "key": "裤佬博看听书",
-      "name": "博看丨听书",
-      "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/js/asset_86074e0b.js",
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1
-      },
-      "ext": "https://ghfast.top/https://raw.githubusercontent.com/LDeom/Avbox_json/main/ext/asset_c7d6eed6.js",
-      "searchable": 1,
-      "quickSearch": 0
     },
     {
       "key": "戏曲",
@@ -2735,6 +2785,13 @@
       "playerType": 2
     },
     {
+      "name": "🐟斗鱼 ┃ 一起看公网",
+      "type": 0,
+      "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
+      "playerType": 1,
+      "ua": "okhttp/3.15"
+    },
+    {
       "name": "🎙️YY轮播 ┃ 影视公网",
       "type": 0,
       "url": "https://sub.ottiptv.cc/yylunbo.m3u",
@@ -2749,13 +2806,6 @@
       "ua": "okhttp/3.15"
     },
     {
-      "name": "🐟斗鱼 ┃ 一起看公网",
-      "type": 0,
-      "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
-      "playerType": 1,
-      "ua": "okhttp/3.15"
-    },
-    {
       "name": "🍚饭太硬 ┃ 精选频道",
       "type": 0,
       "url": "https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u",
@@ -2763,13 +2813,11 @@
       "ua": "okhttp/3.15"
     },
     {
-      "name": "🐎小马综合 ┃ 高清直播",
+      "name": "📡自动更新 ┃ 全国电视",
       "type": 0,
-      "url": "https://szyyds.cn/tv/live/x.txt",
+      "url": "https://z.szyyds.cn/iptv",
       "playerType": 1,
-      "ua": "okhttp/3.15",
-      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
+      "ua": "okhttp/3.15"
     },
     {
       "name": "🎵音乐台 ┃ 现场MV",
@@ -2826,16 +2874,6 @@
       "url": "Web"
     },
     {
-      "name": "CK",
-      "type": 0,
-      "url": "https://www.ckplayer.vip/jiexi/?url=",
-      "ext": {
-        "header": {
-          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-        }
-      }
-    },
-    {
       "name": "虾米",
       "type": 0,
       "url": "https://jx.xmflv.com/?url=",
@@ -2846,9 +2884,9 @@
       }
     },
     {
-      "name": "冰豆",
+      "name": "CK",
       "type": 0,
-      "url": "https://bd.jx.cn/?url=",
+      "url": "https://www.ckplayer.vip/jiexi/?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -2866,9 +2904,9 @@
       }
     },
     {
-      "name": "诺讯",
+      "name": "红茶",
       "type": 0,
-      "url": "https://www.nxflv.com/?url=",
+      "url": "https://jx.4kdv.com/?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -2876,9 +2914,19 @@
       }
     },
     {
-      "name": "红茶",
+      "name": "冰豆",
       "type": 0,
-      "url": "https://jx.4kdv.com/?url=",
+      "url": "https://bd.jx.cn/?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+        }
+      }
+    },
+    {
+      "name": "盘古",
+      "type": 0,
+      "url": "https://www.playm3u8.cn/jiexi.php?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -2896,9 +2944,9 @@
       }
     },
     {
-      "name": "盘古",
+      "name": "okjx",
       "type": 0,
-      "url": "https://www.playm3u8.cn/jiexi.php?url=",
+      "url": "https://okjx.cc/?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -2946,9 +2994,9 @@
       }
     },
     {
-      "name": "七七",
+      "name": "XY",
       "type": 0,
-      "url": "https://jx.77flv.cc/?url=",
+      "url": "https://jx.xyflv.cc/?url=",
       "ext": {
         "header": {
           "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
